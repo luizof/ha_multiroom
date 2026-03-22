@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#000000"/>
+  <!-- Stylized AAH brush text with horizontal strike -->
+  <text x="128" y="160" text-anchor="middle"
+        font-family="Impact,Arial Black,sans-serif"
+        font-weight="900" font-size="120"
+        fill="#E01020"
+        style="font-style:italic; letter-spacing:-6px;"
+        transform="rotate(-8, 128, 140)">AAH</text>
+  <!-- Horizontal brush stroke line -->
+  <line x1="20" y1="148" x2="250" y2="128" stroke="#E01020" stroke-width="8" stroke-linecap="round"/>
+</svg>

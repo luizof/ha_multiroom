@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Multiroom Audio",
+        "description": "Enter the IP address of your multiroom device.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "name": "Name prefix"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the device. Check the IP and port.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  }
+}

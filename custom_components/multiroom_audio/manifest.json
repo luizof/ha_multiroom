@@ -1,0 +1,11 @@
+{
+  "domain": "multiroom_audio",
+  "name": "Multiroom Audio (PMR7)",
+  "codeowners": ["@luizof"],
+  "config_flow": true,
+  "documentation": "https://github.com/luizof/ha_multiroom",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/luizof/ha_multiroom/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
